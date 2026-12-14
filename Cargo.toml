@@ -1,0 +1,9 @@
+[package]
+name = "random_prime"
+version = "0.1.0"
+edition = "2024"
+description = "Generate random prime numbers with an arbitrary number of decimal digits"
+
+[profile.release]
+opt-level = 3
+lto = true
